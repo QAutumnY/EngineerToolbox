@@ -1,0 +1,56 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "msvc2022-qt683-debug",
+      "displayName": "MSVC 2022 + Qt 6.8.3 (Debug)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/msvc2022-qt683-debug",
+      "cacheVariables": {
+        "CMAKE_PREFIX_PATH": "$env{QTDIR}",
+        "CMAKE_INSTALL_PREFIX": "${sourceDir}/dist/debug",
+        "BUILD_TESTING": "ON"
+      }
+    },
+    {
+      "name": "msvc2022-qt683-release",
+      "displayName": "MSVC 2022 + Qt 6.8.3 (Release)",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/msvc2022-qt683-release",
+      "cacheVariables": {
+        "CMAKE_PREFIX_PATH": "$env{QTDIR}",
+        "CMAKE_INSTALL_PREFIX": "${sourceDir}/dist/release",
+        "BUILD_TESTING": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "msvc2022-qt683-debug",
+      "configurePreset": "msvc2022-qt683-debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "msvc2022-qt683-release",
+      "configurePreset": "msvc2022-qt683-release",
+      "configuration": "Release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "msvc2022-qt683-debug",
+      "configurePreset": "msvc2022-qt683-debug",
+      "configuration": "Debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

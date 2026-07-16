@@ -1,0 +1,117 @@
+QMainWindow, QWidget#contentArea {
+    background: #f5f7fb;
+}
+
+QLabel#pageTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+QLabel#pageDescription {
+    color: #64748b;
+    font-size: 13px;
+}
+
+QFrame#welcomeCard, QFrame#toolCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+QLabel#welcomeTag {
+    color: #1d4ed8;
+    background: #dbeafe;
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QLabel#welcomeTitle {
+    color: #0f172a;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+QLabel#welcomeBody, QLabel#hintBody {
+    color: #475569;
+    font-size: 14px;
+}
+
+QFrame#welcomeHint {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+QLabel#hintTitle {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+QGroupBox {
+    background: #ffffff;
+    border: 1px solid #dfe5ee;
+    border-radius: 9px;
+    margin-top: 12px;
+    padding-top: 10px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 5px;
+    color: #334155;
+}
+
+QPushButton {
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 7px 14px;
+    min-height: 18px;
+}
+
+QPushButton:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+QPushButton:pressed {
+    background: #e2e8f0;
+}
+
+QPushButton[primary="true"] {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+QPushButton[primary="true"]:hover {
+    background: #1d4ed8;
+}
+
+QPushButton:disabled {
+    color: #94a3b8;
+    background: #f1f5f9;
+    border-color: #e2e8f0;
+}
+
+QCheckBox {
+    spacing: 7px;
+}
+
+QStatusBar {
+    background: #ffffff;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+}
+
+QSplitter::handle {
+    background: #e2e8f0;
+    width: 1px;
+    height: 1px;
+}
